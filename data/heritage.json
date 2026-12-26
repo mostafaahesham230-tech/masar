@@ -31,7 +31,9 @@
     31.240308,
     30.051725
    ]
-  ]
+  ],
+  "ar_body": "سينما قائمة في وسط البلد، مسجّلة في OpenStreetMap ببصمة مبناها. مفيش مصدر منشور لسنة الافتتاح ولا للمعماري، فمش مكتوبين هنا.",
+  "en_body": "A cinema in downtown Cairo with its footprint mapped in OpenStreetMap. No published source gives its opening year or its architect, so neither is stated here."
  },
  {
   "id": "yacoubian_building",
@@ -67,7 +69,9 @@
     31.240097,
     30.050912
    ]
-  ]
+  ],
+  "ar_body": "بقيت معروفة عالميًا برواية علاء الأسواني (٢٠٠٢) اللي حملت اسمها، واتحوّلت لفيلم ٢٠٠٦ ومسلسل ٢٠٠٧. المبنى نفسه قائم وله بصمة في OpenStreetMap.",
+  "en_body": "The building became known worldwide through Alaa Al-Aswany's 2002 novel that carries its name, filmed in 2006 and made into a TV series in 2007. The building itself stands and has an OpenStreetMap footprint."
  },
  {
   "id": "tiring_building",
@@ -105,7 +109,9 @@
     31.250938,
     30.051201
    ]
-  ]
+  ],
+  "ar_body": "مبنى في وسط البلد، ارتفاعه ١٥ متر موسوم في OpenStreetMap نفسه — يعني الرقم من الخريطة، مش قياس ميداني.",
+  "en_body": "A downtown building whose 15 m height is an OpenStreetMap tag, not a field measurement."
  },
  {
   "id": "cinema_radio",
@@ -171,7 +177,9 @@
     31.239028,
     30.049054
    ]
-  ]
+  ],
+  "ar_body": "صمّمها المعماري الفرنسي ماكس إدري، اللي صمّم كمان الإيموبيليا مع جاستون روسي (حسب ويكيبيديا). ارتفاعها محسوب من عدد الأدوار (٦ × ٣٫٢ م) ومش موسوم.",
+  "en_body": "Designed by the French architect Max Edrie, who also designed Immobilia with Gaston Rossi (per Wikipedia). Its height is computed from its floor count (6 × 3.2 m), not tagged."
  },
  {
   "id": "banque_misr",
@@ -207,7 +215,9 @@
     31.244221,
     30.048226
    ]
-  ]
+  ],
+  "ar_body": "بنك مصر اتأسس سنة ١٩٢٠ على إيد طلعت حرب باشا ويوسف أصلان قطاوي وجوزيف سيكوريل، واتأمّم ١٩٦٠ (حسب ويكيبيديا). مبنى البنك في وسط البلد من تصميم المعماري الإيطالي أنطونيو لاشياك (حسب كايرو ٣٦٠).",
+  "en_body": "Banque Misr was founded in 1920 by Talaat Harb Pasha, Joseph Aslan Cattaui and Joseph Cicurel, and nationalised in 1960 (per Wikipedia). Its downtown building was designed by the Italian architect Antonio Lasciac (per Cairo360)."
  },
  {
   "id": "egyptian_exchange",
@@ -267,7 +277,9 @@
     31.240799,
     30.047867
    ]
-  ]
+  ],
+  "ar_body": "مقر البورصة المصرية. البورصة بتضم سوقي القاهرة والإسكندرية بمجلس إدارة واحد ونفس أنظمة التداول والتسوية (حسب ويكيبيديا).",
+  "en_body": "The home of the Egyptian Exchange, which comprises the Cairo and Alexandria exchanges under one board with the same trading, clearing and settlement systems (per Wikipedia)."
  },
  {
   "id": "groppi_building",
@@ -377,6 +389,41 @@
     31.237739,
     30.04776
    ]
-  ]
+  ],
+  "ar_body": "مبنى معروف باسم جروبي. ارتفاعه محسوب من عدد أدواره (٧ × ٣٫٢ م) ومش من وسم ارتفاع، عشان كده تقريبي.",
+  "en_body": "A building known as Groppi. Its height is computed from its floor count (7 x 3.2 m) rather than a height tag, so it is approximate."
+ },
+ {
+  "id": "immobilia",
+  "ar": "عمارة الإيموبيليا",
+  "en": "Immobilia Building",
+  "map": false,
+  "year": "١٩٣٧–١٩٤٠",
+  "architect_ar": "ماكس إدري وجاستون روسي",
+  "architect_en": "Max Edrie and Gaston Rossi",
+  "ar_body": "أول ناطحة سحاب في القاهرة بحسب ويكيبيديا، ومساحتها ٥٬٤٤٤ م² عند تقاطع قصر النيل وشارع شريف. مسابقة التصميم سنة ١٩٣٧ كسبها الفرنسي ماكس إدري والإيطالي جاستون روسي، والبناء اتم سنة ١٩٤٠ بأيدٍ نحو ٤٠٠٠ عامل. جناحين على شكل حرف U، واحد ١٣ دور والتاني ١١، فيهم ٣٧٠ شقة و٢٧ أسانسير.",
+  "en_body": "Considered Cairo's first skyscraper (per Wikipedia), 5,444 m2 at the corner of Qasr el-Nil and Sherif streets. A 1937 design competition was won by the French Max Edrie and the Italian Gaston Rossi; construction finished in 1940 with about 4,000 workers. Two U-shaped blocks, one of 13 floors and one of 11, holding 370 apartments and 27 lifts.",
+  "height_m": null,
+  "height_src": "غير معروف: مفيش ارتفاع بالمتر منشور، بس عدد الأدوار",
+  "photo": "https://upload.wikimedia.org/wikipedia/commons/d/d0/Immobilia_Building_construction-1.jpg",
+  "photo_cap_ar": "الإيموبيليا وقت البناء — ويكيميديا كومنز",
+  "photo_cap_en": "Immobilia during construction, Wikimedia Commons",
+  "wiki": "https://en.wikipedia.org/wiki/Immobilia_Building"
+ },
+ {
+  "id": "triesta",
+  "ar": "عمارة دي تريستا",
+  "en": "De Triesta Building",
+  "map": false,
+  "year": "١٩١١",
+  "architect_ar": "أنطونيو لاشياك",
+  "architect_en": "Antonio Lasciac",
+  "ar_body": "معروفة كمان بعمارة أسيكيورازيوني، في ١٢ شارع علوي المتفرع من قصر النيل. بناها المعماري الإيطالي أنطونيو لاشياك سنة ١٩١١ بتمويل شركة تأمين إيطالية، وخمسة أدوار إدارية على حوالي ١٣٣٠ م²، وجدّدتها الحكومة سنة ٢٠١٥ (حسب كايرو ٣٦٠).",
+  "en_body": "Also known as the Assicurazioni building, at 12 Alawi Street off Qasr el-Nil. Built in 1911 by the Italian architect Antonio Lasciac for an Italian insurance company: five office floors over about 1,330 m2, restored by the government in 2015 (per Cairo360).",
+  "height_m": null,
+  "height_src": "غير معروف: عدد الأدوار منشور، والارتفاع بالمتر لأ",
+  "wiki": "https://www.cairo360.com/ar/article/%D8%A7%D9%84%D8%AD%D9%8A%D8%A7%D8%A9-%D9%81%D9%8A-%D9%83%D8%A7%D9%8A%D8%B1%D9%88/%D8%B9%D9%85%D8%A7%D8%B1%D8%A9-%D8%AF%D9%8A-%D8%AA%D8%B1%D9%8A%D8%B3%D8%AA%D8%A7-%D8%AC%D9%85%D8%A7%D9%84-%D9%88%D8%AA%D8%A7%D8%B1%D9%8A%D8%AE-%D9%81%D9%8A-%D9%88%D8%B3%D8%B7-%D8%A7%D9%84%D8%A8/",
+  "src_label_ar": "كايرو ٣٦٠",
+  "src_label_en": "Cairo360"
  }
 ]
