@@ -1,0 +1,382 @@
+[
+ {
+  "id": "miami_cinema",
+  "ar": "سينما ميامي",
+  "en": "Miami Cinema",
+  "lat": 30.051486,
+  "lon": 31.240573,
+  "osm": "https://www.openstreetmap.org/way/165500633",
+  "height_m": 14.0,
+  "height_src": "تقدير من بصمة المبنى في OSM",
+  "footprint": true,
+  "footprint_dist_m": 7.5,
+  "ring": [
+   [
+    31.240308,
+    30.051725
+   ],
+   [
+    31.240968,
+    30.051421
+   ],
+   [
+    31.240851,
+    30.051247
+   ],
+   [
+    31.240178,
+    30.051568
+   ],
+   [
+    31.240308,
+    30.051725
+   ]
+  ]
+ },
+ {
+  "id": "yacoubian_building",
+  "ar": "عمارة يعقوبيان",
+  "en": "Yacoubian Building",
+  "lat": 30.051045,
+  "lon": 31.240469,
+  "osm": "https://www.openstreetmap.org/way/107511575",
+  "height_m": 14.0,
+  "height_src": "تقدير من بصمة المبنى في OSM",
+  "footprint": true,
+  "footprint_dist_m": 8.8,
+  "wiki": "https://en.wikipedia.org/wiki/The_Yacoubian_Building",
+  "extract": "The Yacoubian Building is a novel by Egyptian author Alaa-Al-Aswany. The book was made into a film of the same name in 2006 and into a TV series in 2007.",
+  "ring": [
+   [
+    31.240097,
+    30.050912
+   ],
+   [
+    31.240425,
+    30.050696
+   ],
+   [
+    31.240841,
+    30.051196
+   ],
+   [
+    31.240445,
+    30.051393
+   ],
+   [
+    31.240097,
+    30.050912
+   ]
+  ]
+ },
+ {
+  "id": "tiring_building",
+  "ar": "عمارة تيرينج",
+  "en": "Tiring Building",
+  "lat": 30.050982,
+  "lon": 31.250961,
+  "osm": "https://www.openstreetmap.org/way/923837032",
+  "height_m": 15.0,
+  "height_src": "OSM height tag",
+  "footprint": true,
+  "footprint_dist_m": 2.8,
+  "ring": [
+   [
+    31.250938,
+    30.051201
+   ],
+   [
+    31.250721,
+    30.050971
+   ],
+   [
+    31.251017,
+    30.050764
+   ],
+   [
+    31.251109,
+    30.050785
+   ],
+   [
+    31.251201,
+    30.051029
+   ],
+   [
+    31.250938,
+    30.051201
+   ]
+  ]
+ },
+ {
+  "id": "cinema_radio",
+  "ar": "سينما راديو",
+  "en": "Cinema Radio",
+  "lat": 30.04886,
+  "lon": 31.239082,
+  "osm": "https://www.openstreetmap.org/way/769165199",
+  "height_m": 19.2,
+  "height_src": "levels x 3.2 (computed)",
+  "footprint": true,
+  "footprint_dist_m": 4.2,
+  "ring": [
+   [
+    31.239028,
+    30.049054
+   ],
+   [
+    31.239176,
+    30.048961
+   ],
+   [
+    31.239193,
+    30.048981
+   ],
+   [
+    31.239287,
+    30.048922
+   ],
+   [
+    31.239075,
+    30.048666
+   ],
+   [
+    31.238984,
+    30.048718
+   ],
+   [
+    31.239008,
+    30.048752
+   ],
+   [
+    31.238877,
+    30.048835
+   ],
+   [
+    31.238937,
+    30.048906
+   ],
+   [
+    31.23905,
+    30.048835
+   ],
+   [
+    31.239089,
+    30.048883
+   ],
+   [
+    31.238955,
+    30.048967
+   ],
+   [
+    31.239028,
+    30.049054
+   ]
+  ]
+ },
+ {
+  "id": "banque_misr",
+  "ar": "بنك مصر",
+  "en": "Banque Misr",
+  "lat": 30.048052,
+  "lon": 31.244605,
+  "osm": "https://www.openstreetmap.org/way/1116281346",
+  "height_m": 14.0,
+  "height_src": "تقدير من بصمة المبنى في OSM",
+  "footprint": true,
+  "footprint_dist_m": 8.4,
+  "wiki": "https://en.wikipedia.org/wiki/Banque_Misr",
+  "extract": "Banque Misr S.A.E. is a major Egyptian bank, one of Egypt's big five banks. Founded in 1920, the bank has branch offices in all of Egypt's governorates, and currency exchange and work permit offices for foreign workers in Egypt. It was co-founded by economist Talaat Harb Pasha, industrialist Joseph Aslan Cattaui Pasha and Joseph Cicurel. The government of the United Arab Republic nationalized the bank in 1960.",
+  "ring": [
+   [
+    31.244221,
+    30.048226
+   ],
+   [
+    31.245009,
+    30.048189
+   ],
+   [
+    31.244989,
+    30.047877
+   ],
+   [
+    31.244201,
+    30.047914
+   ],
+   [
+    31.244221,
+    30.048226
+   ]
+  ]
+ },
+ {
+  "id": "egyptian_exchange",
+  "ar": "البورصة المصرية",
+  "en": "Egyptian Exchange",
+  "lat": 30.047754,
+  "lon": 31.240932,
+  "osm": "https://www.openstreetmap.org/way/97232304",
+  "height_m": 14.0,
+  "height_src": "تقدير من بصمة المبنى في OSM",
+  "footprint": true,
+  "footprint_dist_m": 8.8,
+  "wiki": "https://en.wikipedia.org/wiki/Egyptian_Exchange",
+  "extract": "The Egyptian Exchange (EGX), Egypt's stock exchange, comprises two exchanges, Cairo and Alexandria, both governed by the same board of directors and sharing the same trading, clearing and settlement systems. Presently, the chairman of the Egyptian Exchange is Omar Radwan.",
+  "ring": [
+   [
+    31.240799,
+    30.047867
+   ],
+   [
+    31.240801,
+    30.047623
+   ],
+   [
+    31.241056,
+    30.047614
+   ],
+   [
+    31.241065,
+    30.047863
+   ],
+   [
+    31.241036,
+    30.047878
+   ],
+   [
+    31.241005,
+    30.047888
+   ],
+   [
+    31.240952,
+    30.047894
+   ],
+   [
+    31.240902,
+    30.047894
+   ],
+   [
+    31.240859,
+    30.047888
+   ],
+   [
+    31.240828,
+    30.047876
+   ],
+   [
+    31.240799,
+    30.047867
+   ]
+  ]
+ },
+ {
+  "id": "groppi_building",
+  "ar": "عمارة جروبي",
+  "en": "Groppi Building",
+  "lat": 30.047602,
+  "lon": 31.237891,
+  "osm": "https://www.openstreetmap.org/way/768636275",
+  "height_m": 22.4,
+  "height_src": "levels x 3.2 (computed)",
+  "footprint": true,
+  "footprint_dist_m": 5.2,
+  "ring": [
+   [
+    31.237739,
+    30.04776
+   ],
+   [
+    31.237782,
+    30.047749
+   ],
+   [
+    31.237786,
+    30.047759
+   ],
+   [
+    31.237862,
+    30.047736
+   ],
+   [
+    31.237857,
+    30.047723
+   ],
+   [
+    31.237958,
+    30.047693
+   ],
+   [
+    31.237962,
+    30.047701
+   ],
+   [
+    31.238032,
+    30.04768
+   ],
+   [
+    31.238028,
+    30.047669
+   ],
+   [
+    31.238071,
+    30.047656
+   ],
+   [
+    31.238086,
+    30.047633
+   ],
+   [
+    31.238088,
+    30.047606
+   ],
+   [
+    31.238083,
+    30.04758
+   ],
+   [
+    31.238063,
+    30.047556
+   ],
+   [
+    31.237762,
+    30.047444
+   ],
+   [
+    31.237702,
+    30.047565
+   ],
+   [
+    31.237785,
+    30.047596
+   ],
+   [
+    31.237814,
+    30.047568
+   ],
+   [
+    31.23784,
+    30.047574
+   ],
+   [
+    31.237839,
+    30.047641
+   ],
+   [
+    31.237817,
+    30.047648
+   ],
+   [
+    31.237801,
+    30.047608
+   ],
+   [
+    31.237693,
+    30.047643
+   ],
+   [
+    31.237739,
+    30.04776
+   ]
+  ]
+ }
+]
