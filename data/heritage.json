@@ -204,7 +204,10 @@
   "why_en": "Designed by Max Edrie, the French architect who designed Immobilia with Gaston Rossi.",
   "why_ar": "صممها ماكس إدري، المعماري الفرنسي اللي صمم الإيموبيليا مع جاستون روسي.",
   "story_en": "Designed by the French architect Max Edrie, who also designed Immobilia with Gaston Rossi. Six floors above the street.",
-  "story_ar": "صممها المعماري الفرنسي ماكس إدري، اللي صمم كمان الإيموبيليا مع جاستون روسي. ستة أدوار فوق الشارع."
+  "story_ar": "صممها المعماري الفرنسي ماكس إدري، اللي صمم كمان الإيموبيليا مع جاستون روسي. ستة أدوار فوق الشارع.",
+  "photo": "photos/heritage_cinema_radio.webp",
+  "photo_cap_ar": "سينما راديو في شارع طلعت حرب",
+  "photo_cap_en": "Cinema Radio on Talaat Harb Street"
  },
  {
   "id": "banque_misr",
@@ -315,7 +318,10 @@
   "why_en": "The home of the Egyptian Exchange, which runs the Cairo and Alexandria exchanges under one board.",
   "why_ar": "مقر البورصة المصرية اللي بتدير بورصتي القاهرة والإسكندرية بمجلس إدارة واحد.",
   "story_en": "The Egyptian Exchange comprises two exchanges, Cairo and Alexandria, governed by the same board of directors and sharing the same trading, clearing and settlement systems.",
-  "story_ar": "البورصة المصرية بتضم بورصتين، القاهرة والإسكندرية، بيحكمهم نفس مجلس الإدارة وبيشاركوا نفس أنظمة التداول والتسوية."
+  "story_ar": "البورصة المصرية بتضم بورصتين، القاهرة والإسكندرية، بيحكمهم نفس مجلس الإدارة وبيشاركوا نفس أنظمة التداول والتسوية.",
+  "photo": "photos/heritage_egyptian_exchange.webp",
+  "photo_cap_ar": "البورصة المصرية في شارع الشريفين",
+  "photo_cap_en": "The Egyptian Exchange on Sharifein Street"
  },
  {
   "id": "groppi_building",
@@ -475,6 +481,9 @@
   "why_en": "Built in 1911 by Antonio Lasciac for an Italian insurance company.",
   "why_ar": "بناها أنطونيو لاشياك سنة ١٩١١ لشركة تأمين إيطالية.",
   "story_en": "Also known as the Assicurazioni building, at 12 Alawi Street off Qasr el-Nil. Built in 1911 by the Italian architect Antonio Lasciac for an Italian insurance company: five office floors over about 1,330 m2, restored by the government in 2015.",
-  "story_ar": "معروفة كمان بمبنى الأسيشوراتسيوني، في ١٢ شارع علوي متفرع من قصر النيل. بناها المعماري الإيطالي أنطونيو لاشياك سنة ١٩١١ لشركة تأمين إيطالية: خمسة أدوار مكاتب على نحو ١٣٣٠ م²، ورممتها الحكومة سنة ٢٠١٥."
+  "story_ar": "معروفة كمان بمبنى الأسيشوراتسيوني، في ١٢ شارع علوي متفرع من قصر النيل. بناها المعماري الإيطالي أنطونيو لاشياك سنة ١٩١١ لشركة تأمين إيطالية: خمسة أدوار مكاتب على نحو ١٣٣٠ م²، ورممتها الحكومة سنة ٢٠١٥.",
+  "photo": "photos/heritage_triesta.webp",
+  "photo_cap_ar": "عمارة دي تريستا في شارع علوي",
+  "photo_cap_en": "The De Triesta building on Alawi Street"
  }
 ]
