@@ -1,0 +1,236 @@
+{
+ "authored": [
+  "en-US",
+  "ar-EG"
+ ],
+ "entries": [
+  {
+   "id": "egyptian-museum",
+   "kind": "place",
+   "area": "downtown",
+   "lat": 30.047778,
+   "lon": 31.233333,
+   "title": {
+    "en": "The Egyptian Museum",
+    "ar": "المتحف المصري"
+   },
+   "place_line": {
+    "en": "Tahrir Square, downtown Cairo",
+    "ar": "ميدان التحرير، وسط البلد"
+   },
+   "text": {
+    "en-US": "You are standing in the oldest national collection of Egyptian antiquities, the museum Egyptians simply call the Egyptian Museum. It is not arranged by theme but by dynasty and by object, so walking its ground floor is walking the timeline of a civilisation: stone first, then the painted and gilded things. Two of the objects in this building carry more history than most countries keep in a capital city, and both are a few steps from where you are standing.",
+    "ar-EG": "انت واقف في أقدم مجموعة قومية للآثار المصرية، المتحف اللي المصريين بيقولوا عليه ببساطة المتحف المصري. الترتيب هنا مش بالموضوع، بالأسرة وبالقطعة، فالمشي في الدور الأرضي مشي في خط الزمن: الحجر الأول، وبعده الملوّن والمذهّب. وفيه هنا قطعتين فيهم من التاريخ أكتر من اللي بتخزنه عواصم كاملة، والاتنين على بعد خطوات من مكانك."
+   },
+   "sources": [
+    {
+     "label": "Wikipedia — Egyptian Museum",
+     "url": "https://en.wikipedia.org/wiki/Egyptian_Museum"
+    }
+   ]
+  },
+  {
+   "id": "narmer-palette",
+   "kind": "artifact",
+   "place": "egyptian-museum",
+   "title": {
+    "en": "The Narmer Palette",
+    "ar": "لوحة نارمر"
+   },
+   "when": {
+    "en": "about 3100 BC",
+    "ar": "حوالي ٣١٠٠ قبل الميلاد"
+   },
+   "where_found": {
+    "en": "the main deposit at Nekhen (Hierakonpolis)",
+    "ar": "الخبيئة الرئيسية في نخن (هيراكونبوليس)"
+   },
+   "used_for": {
+    "en": "a cosmetic palette, carved with some of the earliest hieroglyphs ever found",
+    "ar": "لوحة تجميل، محفور عليها من أقدم الهيروغليفية اللي اتلقت"
+   },
+   "text": {
+    "en-US": "This is a slab the size of a hand-and-a-half, and it is the earliest Egyptian historical record we have. On one side the king wears the white crown of the south; on the other, the red crown of the north. That is why people read it as the moment Upper and Lower Egypt were joined under one king, Narmer. Its hieroglyphs are among the oldest writing ever found, and the way the figures stand, shoulders square and faces turned, is already the convention Egyptian art kept for three thousand years.",
+    "ar-EG": "دي بلاطة قد كفّ وإيد، وهي أقدم سجل تاريخي مصري عندنا. على وشّ، الملك لابس التاج الأبيض بتاع الجنوب، وعلى الوش التاني التاج الأحمر بتاع الشمال. عشان كده بيتقري إنها لحظة توحيد الوجهين تحت ملك واحد، نارمر. الهيروغليفية اللي عليها من أقدم الكتابة اللي اتلقت، وطريقة وقفة الناس، كتاف مربعة ووشوش متلفّتة، هي نفسها القاعدة اللي مشيت عليها الفن المصري تلات آلاف سنة."
+   },
+   "sources": [
+    {
+     "label": "Wikipedia — Narmer Palette",
+     "url": "https://en.wikipedia.org/wiki/Narmer_Palette"
+    }
+   ]
+  },
+  {
+   "id": "merneptah-stele",
+   "kind": "artifact",
+   "place": "egyptian-museum",
+   "title": {
+    "en": "The Merneptah Stele",
+    "ar": "لوحة مرنبتاح"
+   },
+   "when": {
+    "en": "the reign of Merneptah, 1213–1203 BC",
+    "ar": "عهد مرنبتاح، ١٢١٣–١٢٠٣ قبل الميلاد"
+   },
+   "where_found": {
+    "en": "Thebes, found by Flinders Petrie in 1896",
+    "ar": "طيبة، لقاها فليندرز بيتري سنة ١٨٩٦"
+   },
+   "used_for": {
+    "en": "a victory inscription by the pharaoh Merneptah",
+    "ar": "نقش انتصار للملك مرنبتاح"
+   },
+   "text": {
+    "en-US": "A block of black granite covered in lines of text, and the reason historians stop here is one line near the end: it is the only inscription in this museum that names a people called Israel, and it does so as a group already in the land. Petrie pulled it out of Thebes in 1896. Read the rest of the stone as a king's account of his own year, because that is what it is.",
+    "ar-EG": "بلوكة جرانيت أسود مليانة سطور، والسبب إن المؤرخين بيقفوا عندها سطر واحد قرب الآخر: هي النقش الوحيد في المتحف ده اللي بيذكر شعب اسمه إسرائيل، وبيذكره كجماعة موجودة في الأرض خلاص. بيتري طلّعها من طيبة سنة ١٨٩٦. واقرا باقي الحجر كحكاية ملك عن سنته، لأنه ده بالظبط اللي هو."
+   },
+   "sources": [
+    {
+     "label": "Wikipedia — Merneptah Stele",
+     "url": "https://en.wikipedia.org/wiki/Merneptah_Stele"
+    }
+   ]
+  },
+  {
+   "id": "grand-egyptian-museum",
+   "kind": "place",
+   "area": "giza",
+   "lat": 29.9936,
+   "lon": 31.1186,
+   "title": {
+    "en": "The Grand Egyptian Museum",
+    "ar": "المتحف المصري الكبير"
+   },
+   "place_line": {
+    "en": "Giza, by the pyramids",
+    "ar": "الجيزة، جانب الأهرامات"
+   },
+   "text": {
+    "en-US": "The largest museum in the world built for a single civilisation, and the only place where the scale of that civilisation is the first thing you feel rather than the first thing you read. The mask of Tutankhamun is here now, in the room it was designed around.",
+    "ar-EG": "أكبر متحف في العالم لحضارة واحدة، والمكان الوحيد اللي حجم الحضارة فيه هو أول حاجة تحسّها مش أول حاجة تقراها. قناع توت عنخ آمون بقى هنا دلوقتي، في القاعة اللي اتعملت عشانه."
+   },
+   "sources": [
+    {
+     "label": "Wikipedia — Grand Egyptian Museum",
+     "url": "https://en.wikipedia.org/wiki/Grand_Egyptian_Museum"
+    }
+   ]
+  },
+  {
+   "id": "mask-of-tutankhamun",
+   "kind": "artifact",
+   "place": "grand-egyptian-museum",
+   "title": {
+    "en": "The gold mask of Tutankhamun",
+    "ar": "قناع توت عنخ آمون الذهبي"
+   },
+   "when": {
+    "en": "the reign of Tutankhamun, 1332–1323 BC",
+    "ar": "عهد توت عنخ آمون، ١٣٣٢–١٣٢٣ قبل الميلاد"
+   },
+   "where_found": {
+    "en": "his tomb in the Valley of the Kings, found in 1922 by Howard Carter",
+    "ar": "مقبرته في وادي الملوك، لقاها هوارد كارتر سنة ١٩٢٢"
+   },
+   "used_for": {
+    "en": "a funerary mask, buried with the king",
+    "ar": "قناع جنائزي، اتدفن مع الملك"
+   },
+   "text": {
+    "en-US": "Gold, and a face meant to be the king's forever. It lay on his mummy for more than three thousand years before Howard Carter opened the tomb in 1922, and it left the Egyptian Museum for this building. Stand in front of it and you are looking at the one object most people on earth can picture without being told what it is.",
+    "ar-EG": "دهب، ووش المفروض يفضل وش الملك للأبد. القناع قعد على مومياه أكتر من تلات آلاف سنة قبل ما هوارد كارتر يفتح المقبرة سنة ١٩٢٢، وبعدين ساب المتحف المصري وجيه هنا. تقف قصاده وانت بتبص على القطعة اللي أغلب الناس في الدنيا شايفاها في دماغها من غير ما حد يقولها إيه هي."
+   },
+   "sources": [
+    {
+     "label": "Wikipedia — Mask of Tutankhamun",
+     "url": "https://en.wikipedia.org/wiki/Mask_of_Tutankhamun"
+    }
+   ]
+  },
+  {
+   "id": "nmec",
+   "kind": "place",
+   "area": "fustat",
+   "lat": 30.0075,
+   "lon": 31.2495,
+   "title": {
+    "en": "The National Museum of Egyptian Civilization",
+    "ar": "المتحف القومي للحضارة المصرية"
+   },
+   "place_line": {
+    "en": "Fustat, Old Cairo",
+    "ar": "الفسطاط، مصر القديمة"
+   },
+   "text": {
+    "en-US": "The first museum built to trace Egyptian history as one line, from prehistoric times to the modern day, instead of stopping at the pharaohs. It stands in Fustat, the first Arab capital of Egypt, which is itself part of the story it tells.",
+    "ar-EG": "أول متحف اتبنى عشان يمشي التاريخ المصري كخط واحد، من قبل التاريخ لحد النهارده، بدل ما يقف عند الفراعنة. وهو واقف في الفسطاط، أول عاصمة عربية لمصر، واللي هي نفسها جزء من الحكاية اللي بيحكيها."
+   },
+   "sources": [
+    {
+     "label": "Wikipedia — National Museum of Egyptian Civilization",
+     "url": "https://en.wikipedia.org/wiki/National_Museum_of_Egyptian_Civilization"
+    }
+   ]
+  },
+  {
+   "id": "coptic-museum",
+   "kind": "place",
+   "area": "fustat",
+   "lat": 30.0059,
+   "lon": 31.2306,
+   "title": {
+    "en": "The Coptic Museum",
+    "ar": "المتحف القبطي"
+   },
+   "place_line": {
+    "en": "Coptic Cairo, inside the Roman fortress of Babylon",
+    "ar": "مصر القديمة، جوّه حصن بابليون الروماني"
+   },
+   "text": {
+    "en-US": "Founded in 1908 by Marcus Simaika to hold Coptic antiquities, this is the largest collection of Coptic Christian art anywhere in the world. The land was given by the Coptic Orthodox Church under Pope Cyril V, and the museum stands inside the walls of the Roman fortress of Babylon, so the building and the collection tell the same story: a Christian community in Egypt that is older than most of Europe's churches.",
+    "ar-EG": "اتأسس سنة ١٩٠٨ على إيد مرقص سميكة عشان يضم الآثار القبطية، وهو أكبر مجموعة للفن القبطي في العالم كله. الأرض وهبتها الكنيسة القبطية الأرثوذكسية في عهد البابا كيرلس الخامس، والمتحف واقف جوّه سور حصن بابليون الروماني، فالمبنى والمجموعة بيحكوا نفس الحكاية: مجتمع مسيحي في مصر أقدم من كنايس أوروبا نفسها."
+   },
+   "sources": [
+    {
+     "label": "Wikipedia — Coptic Museum",
+     "url": "https://en.wikipedia.org/wiki/Coptic_Museum"
+    }
+   ]
+  },
+  {
+   "id": "hanging-church",
+   "kind": "place",
+   "area": "fustat",
+   "lat": 30.0053,
+   "lon": 31.2302,
+   "title": {
+    "en": "The Hanging Church",
+    "ar": "الكنيسة المعلقة"
+   },
+   "place_line": {
+    "en": "Coptic Cairo",
+    "ar": "مصر القديمة"
+   },
+   "text": {
+    "en-US": "Saint Virgin Mary's, known to everyone as the Hanging Church, is one of the oldest churches in Egypt, dated to the third century. It is called hanging because it was built over the gatehouse of the Roman fortress, so its floor is the roof of somebody else's building.",
+    "ar-EG": "كنيسة السيدة العذراء، والكل عارفها بالكنيسة المعلقة، من أقدم كنايس مصر، وبيتقال إنها من القرن التالت. اسمها معلقة لأنها اتبنت فوق بوابة الحصن الروماني، فأرضيتها هي سقف مبنى تاني.",
+    "es-ES": "La iglesia de Santa María Virgen, conocida por todos como la Iglesia Colgante, es una de las iglesias más antiguas de Egipto, que data del siglo III. Se llama «colgante» porque se construyó sobre la puerta de la fortaleza romana, por lo que su suelo es el techo del edificio de otra persona.",
+    "es-MX": "La iglesia de Santa María Virgen, conocida por todos como la Iglesia Colgante, es una de las iglesias más antiguas de Egipto, que data del siglo III. Se le llama “colgante” porque se construyó sobre la puerta de la fortaleza romana, por lo que su piso es el techo del edificio de otra persona.",
+    "fr-FR": "L’église de la Sainte Vierge Marie, connue de tous sous le nom d’église suspendue, est l’une des plus anciennes églises d’Égypte, datant du IIIe siècle. Elle est appelée « suspendue » parce qu’elle a été construite au-dessus de la porte de la forteresse romaine, de sorte que son sol est le toit d’un autre bâtiment.",
+    "de-DE": "Die Kirche der Heiligen Jungfrau Maria, die allgemein als Hängende Kirche bekannt ist, ist eine der ältesten Kirchen in Ägypten und stammt aus dem dritten Jahrhundert. Sie wird als hängende Kirche bezeichnet, weil sie über dem Torhaus der römischen Festung errichtet wurde, sodass ihr Boden das Dach eines anderen Gebäudes ist."
+   },
+   "sources": [
+    {
+     "label": "Wikipedia — Hanging Church",
+     "url": "https://en.wikipedia.org/wiki/Hanging_Church"
+    }
+   ],
+   "machine": [
+    "es-ES",
+    "es-MX",
+    "fr-FR",
+    "de-DE"
+   ]
+  }
+ ]
+}
