@@ -33,7 +33,14 @@
    ]
   ],
   "ar_body": "سينما قائمة في وسط البلد، مسجّلة في OpenStreetMap ببصمة مبناها. مفيش مصدر منشور لسنة الافتتاح ولا للمعماري، فمش مكتوبين هنا.",
-  "en_body": "A cinema in downtown Cairo with its footprint mapped in OpenStreetMap. No published source gives its opening year or its architect, so neither is stated here."
+  "en_body": "A cinema in downtown Cairo with its footprint mapped in OpenStreetMap. No published source gives its opening year or its architect, so neither is stated here.",
+  "photo": "photos/heritage_miami_cinema.webp",
+  "photo_cap_ar": "سينما ميامي على شارع ٢٦ يوليو",
+  "photo_cap_en": "Cinema Miami on 26 July Street",
+  "why_en": "A cinema front from downtown's film era, still signed in Arabic and Latin.",
+  "why_ar": "واجهة سينما من عصر السينما في وسط البلد، لسه مكتوب عليها اسمها بالعربي واللاتيني.",
+  "story_en": "A cinema front from downtown's film era. The façade still carries its name in Arabic and Latin, above the shopfronts that now fill the ground floor.",
+  "story_ar": "واجهة سينما من عصر السينما في وسط البلد. الاسم لسه مكتوب عليها بالعربي واللاتيني فوق المحلات اللي بقت في الدور الأرضي."
  },
  {
   "id": "yacoubian_building",
@@ -71,7 +78,14 @@
    ]
   ],
   "ar_body": "بقيت معروفة عالميًا برواية علاء الأسواني (٢٠٠٢) اللي حملت اسمها، واتحوّلت لفيلم ٢٠٠٦ ومسلسل ٢٠٠٧. المبنى نفسه قائم وله بصمة في OpenStreetMap.",
-  "en_body": "The building became known worldwide through Alaa Al-Aswany's 2002 novel that carries its name, filmed in 2006 and made into a TV series in 2007. The building itself stands and has an OpenStreetMap footprint."
+  "en_body": "The building became known worldwide through Alaa Al-Aswany's 2002 novel that carries its name, filmed in 2006 and made into a TV series in 2007. The building itself stands and has an OpenStreetMap footprint.",
+  "photo": "photos/heritage_yacoubian.webp",
+  "photo_cap_ar": "عمارة يعقوبيان في شارع طلعت حرب",
+  "photo_cap_en": "The Yacoubian Building on Talaat Harb Street",
+  "why_en": "Alaa Al-Aswany's 2002 novel made this Talaat Harb building known worldwide.",
+  "why_ar": "رواية علاء الأسواني سنة ٢٠٠٢ خلت العمارة دي في شارع طلعت حرب معروفة في العالم كله.",
+  "story_en": "The building became known worldwide through Alaa Al-Aswany's 2002 novel that carries its name, filmed in 2006 and made into a TV series in 2007. The building itself still stands on Talaat Harb Street.",
+  "story_ar": "العمارة اتشهرت في العالم كله برواية علاء الأسواني سنة ٢٠٠٢ اللي حملت اسمها، واتعملت فيلم سنة ٢٠٠٦ ومسلسل سنة ٢٠٠٧. والعمارة نفسها لسه واقفة في شارع طلعت حرب."
  },
  {
   "id": "tiring_building",
@@ -111,7 +125,14 @@
    ]
   ],
   "ar_body": "مبنى في وسط البلد، ارتفاعه ١٥ متر موسوم في OpenStreetMap نفسه — يعني الرقم من الخريطة، مش قياس ميداني.",
-  "en_body": "A downtown building whose 15 m height is an OpenStreetMap tag, not a field measurement."
+  "en_body": "A downtown building whose 15 m height is an OpenStreetMap tag, not a field measurement.",
+  "photo": "photos/heritage_tiring.webp",
+  "photo_cap_ar": "عمارة تيرينج عند تقاطع الأزبكية",
+  "photo_cap_en": "The Tiring Building, Azbakiya",
+  "why_en": "A department store block whose domed corner tower still carries the Tiring name.",
+  "why_ar": "بلوك متجر كبير لسه برج ركني بقبة واسم تيرينج عليه.",
+  "story_en": "A department store block at the Azbakiya end of the centre, with a domed corner tower and the company's name carved above the top floor.",
+  "story_ar": "بلوك متجر كبير في وسط البلد عند ناحية الأزبكية، له برج ركني بقبة واسم الشركة محفور فوق الدور الأخير."
  },
  {
   "id": "cinema_radio",
@@ -179,7 +200,11 @@
    ]
   ],
   "ar_body": "صمّمها المعماري الفرنسي ماكس إدري، اللي صمّم كمان الإيموبيليا مع جاستون روسي (حسب ويكيبيديا). ارتفاعها محسوب من عدد الأدوار (٦ × ٣٫٢ م) ومش موسوم.",
-  "en_body": "Designed by the French architect Max Edrie, who also designed Immobilia with Gaston Rossi (per Wikipedia). Its height is computed from its floor count (6 × 3.2 m), not tagged."
+  "en_body": "Designed by the French architect Max Edrie, who also designed Immobilia with Gaston Rossi (per Wikipedia). Its height is computed from its floor count (6 × 3.2 m), not tagged.",
+  "why_en": "Designed by Max Edrie, the French architect who designed Immobilia with Gaston Rossi.",
+  "why_ar": "صممها ماكس إدري، المعماري الفرنسي اللي صمم الإيموبيليا مع جاستون روسي.",
+  "story_en": "Designed by the French architect Max Edrie, who also designed Immobilia with Gaston Rossi. Six floors above the street.",
+  "story_ar": "صممها المعماري الفرنسي ماكس إدري، اللي صمم كمان الإيموبيليا مع جاستون روسي. ستة أدوار فوق الشارع."
  },
  {
   "id": "banque_misr",
@@ -217,7 +242,14 @@
    ]
   ],
   "ar_body": "بنك مصر اتأسس سنة ١٩٢٠ على إيد طلعت حرب باشا ويوسف أصلان قطاوي وجوزيف سيكوريل، واتأمّم ١٩٦٠ (حسب ويكيبيديا). مبنى البنك في وسط البلد من تصميم المعماري الإيطالي أنطونيو لاشياك (حسب كايرو ٣٦٠).",
-  "en_body": "Banque Misr was founded in 1920 by Talaat Harb Pasha, Joseph Aslan Cattaui and Joseph Cicurel, and nationalised in 1960 (per Wikipedia). Its downtown building was designed by the Italian architect Antonio Lasciac (per Cairo360)."
+  "en_body": "Banque Misr was founded in 1920 by Talaat Harb Pasha, Joseph Aslan Cattaui and Joseph Cicurel, and nationalised in 1960 (per Wikipedia). Its downtown building was designed by the Italian architect Antonio Lasciac (per Cairo360).",
+  "photo": "photos/heritage_banque_misr.webp",
+  "photo_cap_ar": "بنك مصر في شارع طلعت حرب",
+  "photo_cap_en": "Banque Misr on Talaat Harb Street",
+  "why_en": "Talaat Harb's bank, founded in 1920, in a building by Antonio Lasciac.",
+  "why_ar": "بنك طلعت حرب، اتأسس سنة ١٩٢٠، في مبنى صممه أنطونيو لاشياك.",
+  "story_en": "Banque Misr was founded in 1920 by Talaat Harb Pasha, Joseph Aslan Cattaui and Joseph Cicurel, and nationalised in 1960. Its downtown building was designed by the Italian architect Antonio Lasciac.",
+  "story_ar": "بنك مصر اتأسس سنة ١٩٢٠ على إيد طلعت حرب باشا وجوزيف أصلان قطاوي وجوزيف شيكوريل، واتأمم سنة ١٩٦٠. ومبناه في وسط البلد صممه المعماري الإيطالي أنطونيو لاشياك."
  },
  {
   "id": "egyptian_exchange",
@@ -279,7 +311,11 @@
    ]
   ],
   "ar_body": "مقر البورصة المصرية. البورصة بتضم سوقي القاهرة والإسكندرية بمجلس إدارة واحد ونفس أنظمة التداول والتسوية (حسب ويكيبيديا).",
-  "en_body": "The home of the Egyptian Exchange, which comprises the Cairo and Alexandria exchanges under one board with the same trading, clearing and settlement systems (per Wikipedia)."
+  "en_body": "The home of the Egyptian Exchange, which comprises the Cairo and Alexandria exchanges under one board with the same trading, clearing and settlement systems (per Wikipedia).",
+  "why_en": "The home of the Egyptian Exchange, which runs the Cairo and Alexandria exchanges under one board.",
+  "why_ar": "مقر البورصة المصرية اللي بتدير بورصتي القاهرة والإسكندرية بمجلس إدارة واحد.",
+  "story_en": "The Egyptian Exchange comprises two exchanges, Cairo and Alexandria, governed by the same board of directors and sharing the same trading, clearing and settlement systems.",
+  "story_ar": "البورصة المصرية بتضم بورصتين، القاهرة والإسكندرية، بيحكمهم نفس مجلس الإدارة وبيشاركوا نفس أنظمة التداول والتسوية."
  },
  {
   "id": "groppi_building",
@@ -391,7 +427,14 @@
    ]
   ],
   "ar_body": "مبنى معروف باسم جروبي. ارتفاعه محسوب من عدد أدواره (٧ × ٣٫٢ م) ومش من وسم ارتفاع، عشان كده تقريبي.",
-  "en_body": "A building known as Groppi. Its height is computed from its floor count (7 x 3.2 m) rather than a height tag, so it is approximate."
+  "en_body": "A building known as Groppi. Its height is computed from its floor count (7 x 3.2 m) rather than a height tag, so it is approximate.",
+  "photo": "photos/heritage_groppi.webp",
+  "photo_cap_ar": "مدخل جروبي بالنيون الأصلي",
+  "photo_cap_en": "The Groppi entrance with its neon sign",
+  "why_en": "The arcade named after Groppi, the café whose neon sign still hangs over the entrance.",
+  "why_ar": "العمارة اللي اسمها من جروبي، الكافيه اللي لافتة النيون بتاعته لسه فوق المدخل.",
+  "story_en": "The building is known as Groppi, after the café at its entrance whose neon sign still faces the street. Seven floors above the arcade.",
+  "story_ar": "العمارة معروفة باسم جروبي، على اسم الكافيه اللي عند مدخلها ولافتة النيون بتاعته لسه على الشارع. سبعة أدوار فوق البازار."
  },
  {
   "id": "immobilia",
@@ -405,10 +448,14 @@
   "en_body": "Considered Cairo's first skyscraper (per Wikipedia), 5,444 m2 at the corner of Qasr el-Nil and Sherif streets. A 1937 design competition was won by the French Max Edrie and the Italian Gaston Rossi; construction finished in 1940 with about 4,000 workers. Two U-shaped blocks, one of 13 floors and one of 11, holding 370 apartments and 27 lifts.",
   "height_m": null,
   "height_src": "غير معروف: مفيش ارتفاع بالمتر منشور، بس عدد الأدوار",
-  "photo": "https://upload.wikimedia.org/wikipedia/commons/d/d0/Immobilia_Building_construction-1.jpg",
-  "photo_cap_ar": "الإيموبيليا وقت البناء — ويكيميديا كومنز",
-  "photo_cap_en": "Immobilia during construction, Wikimedia Commons",
-  "wiki": "https://en.wikipedia.org/wiki/Immobilia_Building"
+  "photo": "photos/heritage_immobilia.webp",
+  "photo_cap_ar": "الإيموبيليا وقت البناء، ١٩٣٩",
+  "photo_cap_en": "Immobilia during construction, 1939",
+  "wiki": "https://en.wikipedia.org/wiki/Immobilia_Building",
+  "why_en": "Cairo's first skyscraper: a 1937 competition, finished in 1940, 370 apartments.",
+  "why_ar": "أول ناطحة سحاب في القاهرة: مسابقة سنة ١٩٣٧، وخلصت سنة ١٩٤٠، و٣٧٠ شقة.",
+  "story_en": "Considered Cairo's first skyscraper, 5,444 m2 at the corner of Qasr el-Nil and Sherif streets. A 1937 design competition was won by the French Max Edrie and the Italian Gaston Rossi; construction finished in 1940 with about 4,000 workers. Two U-shaped blocks, one of 13 floors and one of 11, holding 370 apartments and 27 lifts.",
+  "story_ar": "بتتحسب أول ناطحة سحاب في القاهرة، ٥٬٤٤٤ م² عند تقاطع قصر النيل وشارع شريف. مسابقة التصميم سنة ١٩٣٧ كسبها الفرنسي ماكس إدري والإيطالي جاستون روسي، والبناء خلص سنة ١٩٤٠ بنحو ٤٠٠٠ عامل. جناحين على شكل حرف U، واحد ١٣ دور والتاني ١١، فيهم ٣٧٠ شقة و٢٧ أسانسير."
  },
  {
   "id": "triesta",
@@ -424,6 +471,10 @@
   "height_src": "غير معروف: عدد الأدوار منشور، والارتفاع بالمتر لأ",
   "wiki": "https://www.cairo360.com/ar/article/%D8%A7%D9%84%D8%AD%D9%8A%D8%A7%D8%A9-%D9%81%D9%8A-%D9%83%D8%A7%D9%8A%D8%B1%D9%88/%D8%B9%D9%85%D8%A7%D8%B1%D8%A9-%D8%AF%D9%8A-%D8%AA%D8%B1%D9%8A%D8%B3%D8%AA%D8%A7-%D8%AC%D9%85%D8%A7%D9%84-%D9%88%D8%AA%D8%A7%D8%B1%D9%8A%D8%AE-%D9%81%D9%8A-%D9%88%D8%B3%D8%B7-%D8%A7%D9%84%D8%A8/",
   "src_label_ar": "كايرو ٣٦٠",
-  "src_label_en": "Cairo360"
+  "src_label_en": "Cairo360",
+  "why_en": "Built in 1911 by Antonio Lasciac for an Italian insurance company.",
+  "why_ar": "بناها أنطونيو لاشياك سنة ١٩١١ لشركة تأمين إيطالية.",
+  "story_en": "Also known as the Assicurazioni building, at 12 Alawi Street off Qasr el-Nil. Built in 1911 by the Italian architect Antonio Lasciac for an Italian insurance company: five office floors over about 1,330 m2, restored by the government in 2015.",
+  "story_ar": "معروفة كمان بمبنى الأسيشوراتسيوني، في ١٢ شارع علوي متفرع من قصر النيل. بناها المعماري الإيطالي أنطونيو لاشياك سنة ١٩١١ لشركة تأمين إيطالية: خمسة أدوار مكاتب على نحو ١٣٣٠ م²، ورممتها الحكومة سنة ٢٠١٥."
  }
 ]

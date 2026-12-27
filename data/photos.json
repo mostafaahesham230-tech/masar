@@ -268,5 +268,65 @@
   "bytes": 163571,
   "w": 933,
   "h": 1400
+ },
+ "heritage_miami_cinema": {
+  "file": "photos/heritage_miami_cinema.webp",
+  "title": "سينما ميامى 1.png",
+  "license": "CC BY-SA 4.0",
+  "artist": "Omnia adel sayed",
+  "page": "https://commons.wikimedia.org/wiki/File:%D8%B3%D9%8A%D9%86%D9%85%D8%A7_%D9%85%D9%8A%D8%A7%D9%85%D9%89_1.png",
+  "bytes": 44764,
+  "w": 800,
+  "h": 533
+ },
+ "heritage_yacoubian": {
+  "file": "photos/heritage_yacoubian.webp",
+  "title": "Yacoubian BUilding 2022 10 25.jpg",
+  "license": "CC BY-SA 4.0",
+  "artist": "Rattyexaltations",
+  "page": "https://commons.wikimedia.org/wiki/File:Yacoubian_BUilding_2022_10_25.jpg",
+  "bytes": 69024,
+  "w": 800,
+  "h": 533
+ },
+ "heritage_tiring": {
+  "file": "photos/heritage_tiring.webp",
+  "title": "Cairo Tiring department store building DSCF8695.jpg",
+  "license": "CC BY-SA 4.0",
+  "artist": "R Prazeres",
+  "page": "https://commons.wikimedia.org/wiki/File:Cairo_Tiring_department_store_building_DSCF8695.jpg",
+  "bytes": 70760,
+  "w": 800,
+  "h": 533
+ },
+ "heritage_banque_misr": {
+  "file": "photos/heritage_banque_misr.webp",
+  "title": "Banque Misr Cairo.jpg",
+  "license": "CC BY-SA 4.0",
+  "artist": "Boubloub",
+  "page": "https://commons.wikimedia.org/wiki/File:Banque_Misr_Cairo.jpg",
+  "bytes": 80862,
+  "w": 800,
+  "h": 533
+ },
+ "heritage_groppi": {
+  "file": "photos/heritage_groppi.webp",
+  "title": "Groppi caffe.jpg",
+  "license": "CC BY-SA 4.0",
+  "artist": "Mohamed Ouda",
+  "page": "https://commons.wikimedia.org/wiki/File:Groppi_caffe.jpg",
+  "bytes": 46136,
+  "w": 800,
+  "h": 533
+ },
+ "heritage_immobilia": {
+  "file": "photos/heritage_immobilia.webp",
+  "title": "Immobilia Building under construction, 1939",
+  "license": "Public domain",
+  "artist": "unknown (archival photograph)",
+  "page": "https://commons.wikimedia.org/wiki/File:Immobilia_Building_construction-1.jpg",
+  "bytes": 82484,
+  "w": 800,
+  "h": 533
  }
 }
