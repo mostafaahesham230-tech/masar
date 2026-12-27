@@ -7,7 +7,7 @@
   31.2565
  ],
  "buildings": 601,
- "segments": 3496,
+ "segments": 6712,
  "dates": [
   "2026-12-26",
   "2026-06-21"
@@ -25,5 +25,6 @@
   16,
   17
  ],
- "shade": "computed per segment from OSM footprints and solar position"
+ "shade": "computed per segment from OSM footprints and solar position",
+ "network": "OSM ways keyed by node id; footways, pedestrian streets, steps, alleys and service roads included"
 }
